@@ -1,0 +1,24 @@
+site_name: База знаний Demokrat
+site_description: База знаний по amoCRM, виджетам и телефонии для сотрудников клиники Demokrat
+site_author: Demokrat dental clinic
+docs_dir: docs
+site_dir: site
+theme:
+  name: mkdocs
+  language: ru
+  nav_style: dark
+nav:
+  - Главная: index.md
+  - Обучение amoCRM: training.md
+  - Памятка amoCRM: amocrm-memo.md
+  - Шпаргалка сотрудника: employee-cheatsheet.md
+  - Инструкция для администратора: admin-instruction.md
+extra_css:
+  - assets/styles.css
+markdown_extensions:
+  - toc:
+      permalink: true
+  - tables
+  - admonition
+
+use_directory_urls: false
